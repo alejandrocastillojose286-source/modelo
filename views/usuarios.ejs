@@ -1,0 +1,12 @@
+<section class="card">
+  <h1>Usuarios</h1>
+  <% if (usuarios.length === 0) { %>
+    <p>No hay usuarios disponibles. Configura la base de datos para conectar este modelo.</p>
+  <% } else { %>
+    <ul>
+      <% usuarios.forEach((usuario) => { %>
+        <li><%= usuario.nombre %></li>
+      <% }); %>
+    </ul>
+  <% } %>
+</section>

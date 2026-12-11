@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#11100f">
+    <meta name="description" content="ATELIER NOIR: moda consciente, siluetas atemporales y piezas para vestir a tu manera.">
+    <title><%= title %> — ATELIER NOIR</title>
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link rel="stylesheet" href="/css/app.css">
+  </head>
+  <body>
+    <%- include('../partials/navbar') %>
+    <main>
+      <%- body %>
+    </main>
+    <footer class="site-footer">
+      <a class="brand" href="/" aria-label="ATELIER NOIR, volver al inicio">
+        <span class="brand-mark">A</span>
+        <span>ATELIER <span class="brand-light">NOIR</span></span>
+      </a>
+      <span>Vestir a tu manera. © <%= new Date().getFullYear() %></span>
+      <div class="footer-links">
+        <a href="#coleccion">Colección</a>
+        <a href="#manifiesto">Manifiesto</a>
+        <a href="#top">Volver arriba ↑</a>
+      </div>
+    </footer>
+    <script src="/js/app.js" defer></script>
+  </body>
+</html>
